@@ -12,3 +12,5 @@ reviews:
         do not flag snake_case, PascalCase, or other casing as an issue.
         Naming style is a deliberate project choice and is out of scope for
         review.
+        Do not suspend reviews assuming the code is still under development
+        if new or amended commits are only addressing Code Rabbit findings.
